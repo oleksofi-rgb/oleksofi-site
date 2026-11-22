@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generated_at": 1794863400,
+  "generated_at": 1795337150,
   "notices": [
+    {
+      "id": "v21-update-20261122",
+      "revision": 1,
+      "published_at": 1795337150,
+      "starts_at": 1795337150,
+      "ends_at": 1796546750,
+      "severity": "info",
+      "translations": {
+        "uk": {
+          "title": "Готове оновлення V21",
+          "body": "Перейдіть за посиланням і оновіть, будь ласка, додаток.\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh\nЧекаємо на вашу відповідь."
+        },
+        "en": {
+          "title": "V21 update is ready",
+          "body": "Please follow the link to update the app.\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh\nWe look forward to hearing from you."
+        },
+        "ru": {
+          "title": "Готово обновление V21",
+          "body": "Пожалуйста, перейдите по ссылке и обновите приложение.\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh\nЖдём вашего ответа."
+        },
+        "de": {
+          "title": "Update V21 ist verfügbar",
+          "body": "Bitte öffnen Sie den Link und aktualisieren Sie die App.\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh\nWir freuen uns auf Ihre Rückmeldung."
+        },
+        "ja": {
+          "title": "V21アップデートのお知らせ",
+          "body": "リンクからアプリを更新してください。\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh\nご感想をお待ちしています。"
+        },
+        "fr": {
+          "title": "La mise à jour V21 est disponible",
+          "body": "Veuillez suivre le lien pour mettre à jour l’application.\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh\nNous attendons votre retour."
+        },
+        "es": {
+          "title": "La actualización V21 ya está disponible",
+          "body": "Sigue el enlace para actualizar la aplicación, por favor.\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh\nEsperamos tu respuesta."
+        },
+        "it": {
+          "title": "È disponibile l’aggiornamento V21",
+          "body": "Segui il link per aggiornare l’app.\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh\nAspettiamo una tua risposta."
+        },
+        "pl": {
+          "title": "Aktualizacja V21 jest gotowa",
+          "body": "Otwórz link i zaktualizuj aplikację.\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh\nCzekamy na Twoją odpowiedź."
+        },
+        "zh": {
+          "title": "V21 更新已就绪",
+          "body": "请点击链接更新应用。\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh\n期待您的反馈。"
+        },
+        "hi": {
+          "title": "V21 अपडेट तैयार है",
+          "body": "कृपया लिंक खोलकर ऐप अपडेट करें।\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh\nहमें आपके जवाब का इंतज़ार है।"
+        }
+      }
+    },
     {
       "id": "v20-preview-20261116",
       "revision": 1,
