@@ -1,112 +1,58 @@
 {
   "version": 1,
-  "generated_at": 1795337342,
+  "generated_at": 1795339411,
   "notices": [
     {
-      "id": "v21-update-20261122",
+      "id": "v22-update-20261122",
       "revision": 1,
-      "published_at": 1795337150,
-      "starts_at": 1795337150,
-      "ends_at": 1796546750,
+      "published_at": 1795339411,
+      "starts_at": 1795339411,
+      "ends_at": 1796549011,
       "severity": "info",
       "translations": {
         "uk": {
-          "title": "Готове оновлення V21",
-          "body": "Відкрийте Google Play, знайдіть Trader Assistant і натисніть «Оновити».\nЧекаємо на вашу відповідь."
+          "title": "Оновлення додатка",
+          "body": "Відкрийте в пошті лист із посиланням, за яким ви встановлювали Trader Assistant. Перейдіть за цим посиланням і натисніть «Оновити», будь ласка."
         },
         "en": {
-          "title": "V21 update is ready",
-          "body": "Open Google Play, find Trader Assistant and tap Update.\nWe look forward to hearing from you."
+          "title": "App update",
+          "body": "Please open the email with the link you used to install Trader Assistant. Follow that link and tap Update."
         },
         "ru": {
-          "title": "Готово обновление V21",
-          "body": "Откройте Google Play, найдите Trader Assistant и нажмите «Обновить».\nЖдём вашего ответа."
+          "title": "Обновление приложения",
+          "body": "Откройте письмо со ссылкой, по которой вы установили Trader Assistant. Перейдите по ней и нажмите «Обновить», пожалуйста."
         },
         "de": {
-          "title": "Update V21 ist verfügbar",
-          "body": "Öffnen Sie Google Play, suchen Sie nach Trader Assistant und tippen Sie auf „Aktualisieren“.\nWir freuen uns auf Ihre Rückmeldung."
+          "title": "App-Update",
+          "body": "Öffnen Sie bitte die E-Mail mit dem Link, über den Sie Trader Assistant installiert haben. Folgen Sie dem Link und tippen Sie auf „Aktualisieren“."
         },
         "ja": {
-          "title": "V21アップデートのお知らせ",
-          "body": "Google Play で Trader Assistant を検索し、「更新」をタップしてください。\nご感想をお待ちしています。"
+          "title": "アプリの更新",
+          "body": "Trader Assistant のインストールに使ったリンクが記載されたメールを開き、そのリンクから「更新」をタップしてください。"
         },
         "fr": {
-          "title": "La mise à jour V21 est disponible",
-          "body": "Ouvrez Google Play, recherchez Trader Assistant et appuyez sur « Mettre à jour ».\nNous attendons votre retour."
+          "title": "Mise à jour de l’application",
+          "body": "Ouvrez l’e-mail contenant le lien utilisé pour installer Trader Assistant. Suivez ce lien et appuyez sur « Mettre à jour »."
         },
         "es": {
-          "title": "La actualización V21 ya está disponible",
-          "body": "Abre Google Play, busca Trader Assistant y pulsa «Actualizar».\nEsperamos tu respuesta."
+          "title": "Actualización de la aplicación",
+          "body": "Abre el correo con el enlace que usaste para instalar Trader Assistant. Sigue ese enlace y pulsa «Actualizar», por favor."
         },
         "it": {
-          "title": "È disponibile l’aggiornamento V21",
-          "body": "Apri Google Play, cerca Trader Assistant e tocca «Aggiorna».\nAspettiamo una tua risposta."
+          "title": "Aggiornamento dell’app",
+          "body": "Apri l’email con il link che hai usato per installare Trader Assistant. Segui il link e tocca «Aggiorna»."
         },
         "pl": {
-          "title": "Aktualizacja V21 jest gotowa",
-          "body": "Otwórz Google Play, wyszukaj Trader Assistant i kliknij „Aktualizuj”.\nCzekamy na Twoją odpowiedź."
+          "title": "Aktualizacja aplikacji",
+          "body": "Otwórz wiadomość e-mail z linkiem użytym do instalacji Trader Assistant. Kliknij ten link, a następnie wybierz „Aktualizuj”."
         },
         "zh": {
-          "title": "V21 更新已就绪",
-          "body": "打开 Google Play，搜索 Trader Assistant，然后点按“更新”。\n期待您的反馈。"
+          "title": "应用更新",
+          "body": "请打开含有 Trader Assistant 安装链接的邮件，点击当时使用的链接，然后点按“更新”。"
         },
         "hi": {
-          "title": "V21 अपडेट तैयार है",
-          "body": "Google Play खोलें, Trader Assistant खोजें और «अपडेट करें» पर टैप करें।\nहमें आपके जवाब का इंतज़ार है।"
-        }
-      }
-    },
-    {
-      "id": "v20-preview-20261116",
-      "revision": 1,
-      "published_at": 1794863400,
-      "starts_at": 1794863400,
-      "ends_at": 1795478340,
-      "severity": "info",
-      "translations": {
-        "uk": {
-          "title": "Оновлення Trader Assistant V20",
-          "body": "Приблизно через 5 днів плануємо випустити нову версію V20 з урахуванням ваших побажань і пропозицій. Посилання на оновлення в Google Play надамо додатково. Дякуємо за допомогу! Команда OlekSofi."
-        },
-        "en": {
-          "title": "Trader Assistant V20 update",
-          "body": "We plan to release V20 in approximately 5 days, incorporating your feedback and suggestions. We will share the Google Play update link when it is available. Thank you for helping us! The OlekSofi team."
-        },
-        "pl": {
-          "title": "Aktualizacja Trader Assistant V20",
-          "body": "Za około 5 dni planujemy wydać wersję V20, uwzględniając Wasze uwagi i sugestie. Link do aktualizacji w Google Play udostępnimy, gdy będzie dostępna. Dziękujemy za pomoc! Zespół OlekSofi."
-        },
-        "de": {
-          "title": "Trader Assistant V20 – Update",
-          "body": "In etwa 5 Tagen planen wir Version V20 mit euren Wünschen und Vorschlägen zu veröffentlichen. Den Link zum Update bei Google Play teilen wir, sobald es verfügbar ist. Vielen Dank für eure Hilfe! Euer OlekSofi-Team."
-        },
-        "ja": {
-          "title": "Trader Assistant V20 アップデート",
-          "body": "約5日後に、皆さまのご意見やご要望を反映したV20の公開を予定しています。Google Playの更新リンクは、利用可能になり次第お知らせします。ご協力ありがとうございます！OlekSofiチーム"
-        },
-        "fr": {
-          "title": "Mise à jour Trader Assistant V20",
-          "body": "Nous prévoyons de publier la version V20 dans environ 5 jours, en tenant compte de vos remarques et suggestions. Nous partagerons le lien de mise à jour Google Play dès qu’il sera disponible. Merci pour votre aide ! L’équipe OlekSofi."
-        },
-        "es": {
-          "title": "Actualización de Trader Assistant V20",
-          "body": "Tenemos previsto lanzar V20 en unos 5 días, incorporando sus comentarios y sugerencias. Compartiremos el enlace de actualización de Google Play cuando esté disponible. ¡Gracias por su ayuda! El equipo OlekSofi."
-        },
-        "it": {
-          "title": "Aggiornamento Trader Assistant V20",
-          "body": "Prevediamo di pubblicare V20 tra circa 5 giorni, tenendo conto dei vostri suggerimenti. Condivideremo il link per l'aggiornamento su Google Play quando sarà disponibile. Grazie per il vostro aiuto! Il team OlekSofi."
-        },
-        "zh": {
-          "title": "Trader Assistant V20 更新",
-          "body": "我们计划在大约5天后发布V20版本，并采纳大家的意见和建议。更新在Google Play上线后，我们会提供链接。感谢您的帮助！OlekSofi团队。"
-        },
-        "hi": {
-          "title": "Trader Assistant V20 अपडेट",
-          "body": "हम लगभग 5 दिनों में आपके सुझावों को शामिल करते हुए V20 जारी करने की योजना बना रहे हैं। Google Play पर अपडेट उपलब्ध होने पर हम उसका लिंक साझा करेंगे। सहयोग के लिए धन्यवाद! OlekSofi टीम।"
-        },
-        "ru": {
-          "title": "Обновление Trader Assistant V20",
-          "body": "Примерно через 5 дней планируем выпустить версию V20 с учётом ваших пожеланий и предложений. Ссылку на обновление в Google Play предоставим дополнительно. Спасибо за помощь! Команда OlekSofi."
+          "title": "ऐप अपडेट",
+          "body": "कृपया वह ईमेल खोलें जिसमें Trader Assistant इंस्टॉल करने का लिंक था। उसी लिंक पर जाएँ और “अपडेट करें” पर टैप करें।"
         }
       }
     }
