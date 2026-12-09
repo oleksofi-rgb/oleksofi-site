@@ -9,3 +9,87 @@
 /* Mobile layout hardening: prevent desktop-width canvas on narrow devices */
 html,body{width:100%;max-width:100%;overflow-x:hidden}body{min-width:0}.container{max-width:100%;min-width:0}.hero,.brand-showcase,.section,.product-section,.site-header,footer{max-width:100%;min-width:0}.hero-inner,.showcase-grid,.product-layout,.showcase-copy,.product-layout>div{min-width:0}.hero h1,.hero p,.section h2,.showcase-copy h2{overflow-wrap:break-word}.hero{background-image:linear-gradient(90deg,rgba(5,15,27,.83),rgba(5,15,27,.35)),url('OlekSofi_hero_banner.png');background-position:center;background-size:cover}.hero:before{display:none}
 @media(max-width:760px){html,body{width:100%;overflow-x:clip}.container{width:calc(100% - 32px);max-width:100%}.hero{display:block;min-height:0;background-position:60% center}.hero-inner{padding:66px 0 76px}.hero h1{font-size:clamp(34px,9vw,48px);max-width:100%;line-height:1.14}.intro{font-size:17px;max-width:100%}.header-inner{display:flex;flex-direction:column;align-items:stretch}.brand{align-self:flex-start}nav{display:flex;flex-wrap:nowrap;overflow-x:auto;max-width:100%;white-space:nowrap}.showcase-grid,.product-layout,.features{display:grid;grid-template-columns:minmax(0,1fr)}.showcase-art{width:100%;max-width:310px;justify-self:center}.product-art,.product-art img{width:100%;max-width:100%;height:auto}.actions{max-width:100%}.actions .button{max-width:100%;white-space:normal}.section{padding:58px 0}.eyebrow{letter-spacing:.12em}}
+
+/* Games catalog and Ocean Evolution */
+.games-section {
+  background: radial-gradient(ellipse at 75% 12%, #123e53, transparent 56%), var(--bg);
+}
+.page-title {
+  margin: 0 0 24px;
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1.12;
+  letter-spacing: -.035em;
+}
+.games-intro, .game-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: clamp(20px, 4vw, 42px);
+  align-items: center;
+}
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+  gap: 20px;
+}
+.game-card {
+  max-width: 720px;
+}
+.game-card h2 {
+  margin: 0 0 8px;
+  font-size: clamp(24px, 3.5vw, 36px);
+}
+.game-icon {
+  width: clamp(96px, 16vw, 180px);
+  height: auto;
+  border-radius: 22%;
+  border: 1px solid #5594a8;
+  box-shadow: 0 14px 40px #0005;
+}
+.game-status {
+  margin: 0;
+  color: #b6e4ee;
+  font-size: 15px;
+  font-weight: 800;
+}
+.game-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(245px, 350px);
+  align-items: start;
+  gap: clamp(28px, 6vw, 76px);
+}
+.game-detail .game-icon {
+  width: 104px;
+  margin-bottom: 20px;
+}
+.game-features {
+  padding-left: 22px;
+  color: var(--muted);
+}
+.game-features li + li {
+  margin-top: 8px;
+}
+.game-screenshot {
+  margin: 0;
+}
+.game-screenshot img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+.game-screenshot figcaption, .breadcrumb {
+  margin: 8px 0 20px;
+  font-size: 14px;
+  color: var(--muted);
+}
+nav a[aria-current="page"] {
+  color: #b6e4ee;
+}
+@media (max-width: 760px) {
+  .site-header nav { flex-wrap: wrap; overflow: visible; }
+  .game-detail { grid-template-columns: minmax(0, 1fr); }
+  .game-screenshot { width: min(100%, 350px); }
+}
+@media (max-width: 520px) {
+  .games-intro, .game-card { grid-template-columns: minmax(0, 1fr); }
+}
