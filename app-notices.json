@@ -1,5 +1,60 @@
 {
   "version": 1,
-  "generated_at": 1796460198,
-  "notices": []
+  "generated_at": 1797348811,
+  "notices": [
+    {
+      "id": "v24-update-20261215",
+      "revision": 1,
+      "published_at": 1797348811,
+      "starts_at": 1797348811,
+      "ends_at": 1797953611,
+      "severity": "important",
+      "translations": {
+        "uk": {
+          "title": "Оновіть додаток",
+          "body": "Будь ласка, оновіть Trader Assistant до останньої версії через Google Play.\n\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh"
+        },
+        "en": {
+          "title": "Please update the app",
+          "body": "Please update Trader Assistant to the latest version via Google Play.\n\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh"
+        },
+        "pl": {
+          "title": "Zaktualizuj aplikację",
+          "body": "Prosimy zaktualizować Trader Assistant do najnowszej wersji w Google Play.\n\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh"
+        },
+        "de": {
+          "title": "Bitte aktualisieren Sie die App",
+          "body": "Bitte aktualisieren Sie Trader Assistant über Google Play auf die neueste Version.\n\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh"
+        },
+        "fr": {
+          "title": "Veuillez mettre à jour l’application",
+          "body": "Veuillez mettre à jour Trader Assistant vers la dernière version sur Google Play.\n\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh"
+        },
+        "es": {
+          "title": "Actualiza la aplicación",
+          "body": "Por favor, actualiza Trader Assistant a la última versión a través de Google Play.\n\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh"
+        },
+        "it": {
+          "title": "Aggiorna l’app",
+          "body": "Aggiorna Trader Assistant all’ultima versione tramite Google Play.\n\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh"
+        },
+        "ru": {
+          "title": "Обновите приложение",
+          "body": "Пожалуйста, обновите Trader Assistant до последней версии через Google Play.\n\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh"
+        },
+        "zh": {
+          "title": "请更新应用",
+          "body": "请通过 Google Play 将 Trader Assistant 更新至最新版本。\n\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh"
+        },
+        "hi": {
+          "title": "कृपया ऐप अपडेट करें",
+          "body": "कृपया Google Play से Trader Assistant को नवीनतम संस्करण में अपडेट करें।\n\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh"
+        },
+        "ja": {
+          "title": "アプリを更新してください",
+          "body": "Google Play で Trader Assistant を最新バージョンに更新してください。\n\nhttps://play.google.com/store/apps/details?id=com.ruslan.vpsconnectiontest.fresh"
+        }
+      }
+    }
+  ]
 }
