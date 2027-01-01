@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generated_at": 1797348811,
+  "generated_at": 1798803193,
   "notices": [
+    {
+      "id": "feedback-20270101",
+      "revision": 1,
+      "published_at": 1798803193,
+      "starts_at": 1798803193,
+      "ends_at": 1799407993,
+      "severity": "info",
+      "translations": {
+        "uk": {
+          "title": "Ваша думка важлива!",
+          "body": "Дякуємо, що користуєтеся Trader Assistant! Які функції ви хотіли б бачити в нашому додатку? Напишіть нам через розділ «Напишіть нам». Ми постараємося реалізувати ваші пропозиції.\n\nКоманда OlekSofi"
+        },
+        "en": {
+          "title": "Your opinion matters!",
+          "body": "Thank you for using Trader Assistant! What features would you like to see in our app? Please send us your suggestions through the contact section in the app. We will do our best to implement them.\n\nThe OlekSofi Team"
+        },
+        "pl": {
+          "title": "Twoja opinia jest ważna!",
+          "body": "Dziękujemy za korzystanie z Trader Assistant! Jakie funkcje chciałbyś zobaczyć w naszej aplikacji? Prześlij nam swoje sugestie przez sekcję kontaktu w aplikacji. Postaramy się je zrealizować.\n\nZespół OlekSofi"
+        },
+        "de": {
+          "title": "Ihre Meinung ist uns wichtig!",
+          "body": "Vielen Dank, dass Sie Trader Assistant nutzen! Welche Funktionen wünschen Sie sich in unserer App? Senden Sie uns Ihre Vorschläge über den Kontaktbereich der App. Wir werden unser Bestes tun, um sie umzusetzen.\n\nIhr OlekSofi-Team"
+        },
+        "fr": {
+          "title": "Votre avis compte !",
+          "body": "Merci d’utiliser Trader Assistant ! Quelles fonctionnalités aimeriez-vous voir dans notre application ? Envoyez-nous vos suggestions via la rubrique de contact de l’application. Nous ferons de notre mieux pour les mettre en œuvre.\n\nL’équipe OlekSofi"
+        },
+        "es": {
+          "title": "¡Tu opinión nos importa!",
+          "body": "¡Gracias por usar Trader Assistant! ¿Qué funciones te gustaría ver en nuestra aplicación? Envíanos tus sugerencias desde la sección de contacto de la aplicación. Haremos todo lo posible para implementarlas.\n\nEl equipo de OlekSofi"
+        },
+        "it": {
+          "title": "La tua opinione è importante!",
+          "body": "Grazie per usare Trader Assistant! Quali funzionalità vorresti trovare nella nostra app? Inviaci i tuoi suggerimenti tramite la sezione contatti dell’app. Faremo del nostro meglio per realizzarli.\n\nIl team OlekSofi"
+        },
+        "ru": {
+          "title": "Ваше мнение важно!",
+          "body": "Спасибо, что пользуетесь Trader Assistant! Какие функции вы хотели бы видеть в нашем приложении? Напишите нам через раздел обратной связи в приложении. Мы постараемся реализовать ваши предложения.\n\nКоманда OlekSofi"
+        },
+        "zh": {
+          "title": "您的意见很重要！",
+          "body": "感谢您使用 Trader Assistant！您希望我们的应用增加哪些功能？请通过应用内的联系功能向我们发送建议。我们会尽力实现您的建议。\n\nOlekSofi 团队"
+        },
+        "hi": {
+          "title": "आपकी राय हमारे लिए महत्वपूर्ण है!",
+          "body": "Trader Assistant का उपयोग करने के लिए धन्यवाद! आप हमारे ऐप में कौन-सी सुविधाएँ देखना चाहेंगे? कृपया ऐप के संपर्क अनुभाग के माध्यम से अपने सुझाव भेजें। हम उन्हें लागू करने की पूरी कोशिश करेंगे।\n\nOlekSofi टीम"
+        },
+        "ja": {
+          "title": "皆さまのご意見をお聞かせください！",
+          "body": "Trader Assistant をご利用いただきありがとうございます。アプリにどのような機能を追加してほしいですか？アプリ内のお問い合わせからご提案をお送りください。実現できるよう最善を尽くします。\n\nOlekSofi チーム"
+        }
+      }
+    },
     {
       "id": "v24-update-20261215",
       "revision": 1,
